@@ -1,0 +1,1 @@
+Upload all files to GitHub, then enable GitHub Pages in Settings > Pages.
